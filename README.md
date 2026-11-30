@@ -46,8 +46,8 @@
 ### 1. Clone & Install
 
 ```bash
-git clone https://github.com/your-username/restaurant-website.git
-cd restaurant-website
+git clone https://github.com/aryan45sandilya/Champaran-Jayka.git
+cd Champaran-Jayka
 npm install
 ```
 
